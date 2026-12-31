@@ -1,0 +1,20 @@
+{
+  "key": "DevalayaHero1",
+  "sectionType": "Hero",
+  "folder": "hero",
+  "name": "DevalayaHero1",
+  "editorFields": [
+    "sectionId",
+    "ariaLabel",
+    "video",
+    "videoType",
+    "poster"
+  ],
+  "defaultContent": {
+    "sectionId": "home",
+    "ariaLabel": "Devalaya Mandir Aarti Darshan",
+    "video": "assets/videos/hero-aarti.webm",
+    "videoType": "video/webm",
+    "poster": "assets/images/heritage-architecture.webp"
+  }
+}

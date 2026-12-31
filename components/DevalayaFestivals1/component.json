@@ -1,0 +1,37 @@
+{
+  "key": "DevalayaFestivals1",
+  "sectionType": "Festivals",
+  "folder": "festivals",
+  "name": "DevalayaFestivals1",
+  "editorFields": [
+    "sectionId",
+    "eyebrow",
+    "title",
+    "items"
+  ],
+  "defaultContent": {
+    "sectionId": "festivals",
+    "eyebrow": "UTSAV CALENDAR",
+    "title": "FESTIVALS",
+    "items": [
+      {
+        "id": "rath-yatra",
+        "title": "RATH YATRA",
+        "image": "assets/images/festival-rathyatra.webp",
+        "alt": "Decorated chariot during Rath Yatra"
+      },
+      {
+        "id": "navratri",
+        "title": "NAVRATRI",
+        "image": "assets/images/festival-navratri.webp",
+        "alt": "Goddess Durga decorated for Navratri"
+      },
+      {
+        "id": "diwali",
+        "title": "DIWALI",
+        "image": "assets/images/festival-diwali.webp",
+        "alt": "Clay diyas lit for Diwali"
+      }
+    ]
+  }
+}

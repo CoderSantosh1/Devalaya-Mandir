@@ -1,0 +1,27 @@
+{
+  "key": "DevalayaSpecialPuja1",
+  "sectionType": "SpecialPuja",
+  "folder": "specialpuja",
+  "name": "DevalayaSpecialPuja1",
+  "editorFields": [
+    "sectionId",
+    "title",
+    "tagline",
+    "zoomScale",
+    "image",
+    "imageAlt",
+    "cta"
+  ],
+  "defaultContent": {
+    "sectionId": "special-puja",
+    "title": "SPECIAL PUJA",
+    "tagline": "Family Sankalp & Sanskar",
+    "zoomScale": 2.4,
+    "image": "assets/images/special-puja.webp",
+    "imageAlt": "Puja plates with flowers and lamps prepared for a family ceremony",
+    "cta": {
+      "label": "BOOK PUJA",
+      "href": "#contact"
+    }
+  }
+}

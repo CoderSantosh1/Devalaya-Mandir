@@ -1,0 +1,51 @@
+{
+  "key": "DevalayaDarshan1",
+  "sectionType": "Darshan",
+  "folder": "darshan",
+  "name": "DevalayaDarshan1",
+  "editorFields": [
+    "sectionId",
+    "eyebrow",
+    "title",
+    "panels"
+  ],
+  "defaultContent": {
+    "sectionId": "darshan",
+    "eyebrow": "SACRED SHRINES",
+    "title": "DARSHAN",
+    "panels": [
+      {
+        "id": "ganesha",
+        "title": "Ganesha",
+        "image": "assets/images/darshan-ganesha.webp",
+        "hoverImage": "assets/images/darshan-ganesha-alt.webp",
+        "alt": "Lord Ganesha adorned in festive finery",
+        "hoverAlt": "Carved Ganesha idol with flower garlands"
+      },
+      {
+        "id": "shiva",
+        "title": "Shiva",
+        "image": "assets/images/darshan-shiva.webp",
+        "hoverImage": "assets/images/darshan-shiva-alt.webp",
+        "alt": "Statue of Lord Shiva in meditation",
+        "hoverAlt": "Tall Shiva statue overlooking the sea"
+      },
+      {
+        "id": "krishna",
+        "title": "Radha Krishna",
+        "image": "assets/images/darshan-krishna.webp",
+        "hoverImage": "assets/images/darshan-krishna-alt.webp",
+        "alt": "Radha Krishna shrine decorated with garlands",
+        "hoverAlt": "Radha and Krishna idols in golden finish"
+      },
+      {
+        "id": "devi",
+        "title": "Devi",
+        "image": "assets/images/darshan-devi.webp",
+        "hoverImage": "assets/images/darshan-devi-alt.webp",
+        "alt": "Goddess Durga idol in white and gold",
+        "hoverAlt": "Goddess Durga riding her lion"
+      }
+    ]
+  }
+}

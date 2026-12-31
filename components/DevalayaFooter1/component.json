@@ -1,0 +1,119 @@
+{
+  "key": "DevalayaFooter1",
+  "sectionType": "Footer",
+  "folder": "footer",
+  "name": "DevalayaFooter1",
+  "editorFields": [
+    "logo",
+    "logoAlt",
+    "homeHref",
+    "homeAriaLabel",
+    "description",
+    "socialAriaPrefix",
+    "socialLinks",
+    "exploreTitle",
+    "exploreLinks",
+    "visitTitle",
+    "visitLinks",
+    "addressTitle",
+    "copyrightPrefix",
+    "copyrightCompany",
+    "logoImage",
+    "image",
+    "brand"
+  ],
+  "defaultContent": {
+    "logo": "assets/images/devalaya-logo.svg",
+    "logoAlt": "Devalaya Mandir",
+    "homeHref": "#home",
+    "homeAriaLabel": "Devalaya Mandir Home",
+    "description": "A place of daily darshan, aarti, festivals and seva, keeping Vedic traditions alive for every family since 1998.",
+    "socialAriaPrefix": "Devalaya",
+    "socialLinks": [
+      {
+        "id": "instagram",
+        "label": "Instagram",
+        "href": "https://instagram.com",
+        "icon": "instagram"
+      },
+      {
+        "id": "facebook",
+        "label": "Facebook",
+        "href": "https://facebook.com",
+        "icon": "facebook"
+      },
+      {
+        "id": "youtube",
+        "label": "YouTube",
+        "href": "https://youtube.com",
+        "icon": "youtube"
+      },
+      {
+        "id": "twitter",
+        "label": "Twitter",
+        "href": "https://x.com",
+        "icon": "twitter"
+      }
+    ],
+    "exploreTitle": "Explore",
+    "exploreLinks": [
+      {
+        "id": "footer-home",
+        "label": "Home",
+        "href": "#home"
+      },
+      {
+        "id": "footer-about",
+        "label": "About Us",
+        "href": "#about"
+      },
+      {
+        "id": "footer-sevas",
+        "label": "Daily Sevas",
+        "href": "#sevas"
+      },
+      {
+        "id": "footer-heritage",
+        "label": "Heritage",
+        "href": "#heritage"
+      }
+    ],
+    "visitTitle": "Worship",
+    "visitLinks": [
+      {
+        "id": "footer-festivals",
+        "label": "Festivals",
+        "href": "#festivals"
+      },
+      {
+        "id": "footer-special-puja",
+        "label": "Special Puja",
+        "href": "#special-puja"
+      },
+      {
+        "id": "footer-darshan",
+        "label": "Darshan",
+        "href": "#darshan"
+      },
+      {
+        "id": "footer-contact",
+        "label": "Contact Us",
+        "href": "#contact"
+      }
+    ],
+    "addressTitle": "Visit the Temple",
+    "copyrightPrefix": "Copyright ©",
+    "copyrightCompany": "Devalaya Mandir. All Rights Reserved.",
+    "designedByPrefix": "Designed by",
+    "designedByName": "Lestow",
+    "designedByHref": "https://lestow.com",
+    "logoImage": "assets/images/devalaya-logo.svg",
+    "image": "assets/images/devalaya-logo.svg",
+    "brand": {
+      "phone": "+910000000000",
+      "email": "info@xyz.com",
+      "emailHref": "mailto:info@xyz.com",
+      "fullAddress": "Temple Road, Varanasi, Uttar Pradesh 221001, India"
+    }
+  }
+}

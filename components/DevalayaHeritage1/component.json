@@ -1,0 +1,33 @@
+{
+  "key": "DevalayaHeritage1",
+  "sectionType": "Heritage",
+  "folder": "heritage",
+  "name": "DevalayaHeritage1",
+  "editorFields": [
+    "sectionId",
+    "cards"
+  ],
+  "defaultContent": {
+    "sectionId": "heritage",
+    "cards": [
+      {
+        "id": "architecture",
+        "eyebrow": "01 / ARCHITECTURE",
+        "title": "VIMANA",
+        "image": "assets/images/heritage-architecture.webp",
+        "alt": "Temple vimana and courtyard at dusk",
+        "ctaLabel": "Contact Us",
+        "ctaHref": "#contact"
+      },
+      {
+        "id": "sculpture",
+        "eyebrow": "02 / SCULPTURE",
+        "title": "MANDAPA",
+        "image": "assets/images/heritage-pillars.webp",
+        "alt": "Carved stone pillars of a temple mandapa",
+        "ctaLabel": "Contact Us",
+        "ctaHref": "#contact"
+      }
+    ]
+  }
+}

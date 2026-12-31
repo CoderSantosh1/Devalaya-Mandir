@@ -1,0 +1,84 @@
+{
+  "key": "DevalayaSevas1",
+  "sectionType": "Sevas",
+  "folder": "sevas",
+  "name": "DevalayaSevas1",
+  "editorFields": [
+    "sectionId",
+    "eyebrow",
+    "title",
+    "autoPlayMs",
+    "controls",
+    "hoverAltSuffix",
+    "items"
+  ],
+  "defaultContent": {
+    "sectionId": "sevas",
+    "eyebrow": "DAILY WORSHIP",
+    "title": "SEVAS & PUJAS",
+    "autoPlayMs": 2800,
+    "controls": {
+      "prevAriaLabel": "Previous seva",
+      "nextAriaLabel": "Next seva"
+    },
+    "hoverAltSuffix": "ritual view",
+    "items": [
+      {
+        "id": "maha-aarti",
+        "name": "Maha Aarti",
+        "subtitle": "Evening lamp offering with bells and conch",
+        "timing": "6:30 PM Daily",
+        "image": "assets/images/seva-aarti.webp",
+        "hoverImage": "assets/images/seva-aarti-alt.webp"
+      },
+      {
+        "id": "rudra-abhishek",
+        "name": "Rudra Abhishek",
+        "subtitle": "Sacred bathing ritual offered to Lord Shiva",
+        "timing": "7:00 AM Mondays",
+        "image": "assets/images/seva-abhishek.webp",
+        "hoverImage": "assets/images/seva-abhishek-alt.webp"
+      },
+      {
+        "id": "havan-seva",
+        "name": "Havan Seva",
+        "subtitle": "Vedic fire ritual for health and prosperity",
+        "timing": "9:00 AM Sundays",
+        "image": "assets/images/seva-havan.webp",
+        "hoverImage": "assets/images/seva-havan-alt.webp"
+      },
+      {
+        "id": "pushpa-alankar",
+        "name": "Pushpa Alankar",
+        "subtitle": "Deity decoration with fresh marigold garlands",
+        "timing": "8:00 AM Daily",
+        "image": "assets/images/seva-pushpa.webp",
+        "hoverImage": "assets/images/seva-pushpa-alt.webp"
+      },
+      {
+        "id": "deepa-seva",
+        "name": "Deepa Seva",
+        "subtitle": "Light a row of diyas in your family name",
+        "timing": "7:00 PM Daily",
+        "image": "assets/images/seva-deepa.webp",
+        "hoverImage": "assets/images/seva-deepa-alt.webp"
+      },
+      {
+        "id": "archana-thali",
+        "name": "Archana Thali",
+        "subtitle": "Puja thali with prasad and sankalp",
+        "timing": "10:00 AM Daily",
+        "image": "assets/images/seva-thali.webp",
+        "hoverImage": "assets/images/seva-thali-alt.webp"
+      },
+      {
+        "id": "rangoli-seva",
+        "name": "Rangoli Seva",
+        "subtitle": "Festive rangoli at the temple entrance",
+        "timing": "6:00 AM Fridays",
+        "image": "assets/images/seva-rangoli.webp",
+        "hoverImage": "assets/images/seva-rangoli-alt.webp"
+      }
+    ]
+  }
+}

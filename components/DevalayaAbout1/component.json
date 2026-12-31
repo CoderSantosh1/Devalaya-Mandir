@@ -1,0 +1,66 @@
+{
+  "key": "DevalayaAbout1",
+  "sectionType": "About",
+  "folder": "about",
+  "name": "DevalayaAbout1",
+  "editorFields": [
+    "sectionId",
+    "eyebrow",
+    "titleLine1",
+    "titleLine2",
+    "tagline",
+    "description",
+    "stats",
+    "cta",
+    "images"
+  ],
+  "defaultContent": {
+    "sectionId": "about",
+    "eyebrow": "ABOUT US",
+    "titleLine1": "A LEGACY OF",
+    "titleLine2": "DEVOTION",
+    "tagline": "A sacred home of worship, seva and sanskar since 1998.",
+    "description": "Devalaya Mandir welcomes every devotee to daily darshan, aarti and puja. Our priests keep Vedic traditions alive through festivals, annadan and community seva, so that each generation can find peace and belonging here.",
+    "stats": [
+      {
+        "id": "years-of-seva",
+        "target": 25,
+        "suffix": "+",
+        "line1": "Years of",
+        "line2": "Seva"
+      },
+      {
+        "id": "daily-aartis",
+        "target": 5,
+        "suffix": "",
+        "line1": "Daily",
+        "line2": "Aartis"
+      },
+      {
+        "id": "annual-utsavs",
+        "target": 40,
+        "suffix": "+",
+        "line1": "Annual",
+        "line2": "Utsavs"
+      }
+    ],
+    "cta": {
+      "label": "CONTACT US",
+      "href": "#contact"
+    },
+    "images": {
+      "shikhara": {
+        "key": "assets/images/about-shikhara.webp",
+        "alt": "Carved stone shikhara of a Hindu temple against a blue sky"
+      },
+      "carving": {
+        "key": "assets/images/about-carving.webp",
+        "alt": "Stone sculpture carved on a temple wall"
+      },
+      "diya": {
+        "key": "assets/images/about-diya.webp",
+        "alt": "Lit oil diyas glowing inside the temple"
+      }
+    }
+  }
+}

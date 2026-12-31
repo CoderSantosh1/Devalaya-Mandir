@@ -1,0 +1,425 @@
+{
+  "sections": {
+    "Header": {
+      "DevalayaHeader1": {
+        "logo": "assets/images/devalaya-logo.svg",
+        "logoAlt": "Devalaya Mandir",
+        "homeHref": "#home",
+        "homeAriaLabel": "Devalaya Mandir Home",
+        "leftNavAriaLabel": "Primary Left Navigation",
+        "rightNavAriaLabel": "Primary Right Navigation",
+        "mobileNavAriaLabel": "Mobile Navigation Drawer",
+        "openMenuAriaLabel": "Open navigation menu",
+        "closeMenuAriaLabel": "Close navigation menu",
+        "contactCta": {
+          "label": "Contact Us",
+          "href": "#contact"
+        },
+        "navLinks": [
+          {
+            "id": "home",
+            "label": "Home",
+            "href": "#home"
+          },
+          {
+            "id": "about",
+            "label": "About Us",
+            "href": "#about"
+          },
+          {
+            "id": "sevas",
+            "label": "Daily Sevas",
+            "href": "#sevas"
+          },
+          {
+            "id": "heritage",
+            "label": "Heritage",
+            "href": "#heritage"
+          },
+          {
+            "id": "festivals",
+            "label": "Festivals",
+            "href": "#festivals"
+          },
+          {
+            "id": "special-puja",
+            "label": "Special Puja",
+            "href": "#special-puja"
+          },
+          {
+            "id": "darshan",
+            "label": "Darshan",
+            "href": "#darshan"
+          },
+          {
+            "id": "contact",
+            "label": "Contact Us",
+            "href": "#contact"
+          }
+        ],
+        "logoImage": "assets/images/devalaya-logo.svg",
+        "image": "assets/images/devalaya-logo.svg",
+        "scrollToTop": {
+          "ariaLabel": "Scroll back to top"
+        }
+      }
+    },
+    "Hero": {
+      "DevalayaHero1": {
+        "sectionId": "home",
+        "ariaLabel": "Devalaya Mandir Aarti Darshan",
+        "video": "assets/videos/hero-aarti.webm",
+        "videoType": "video/webm",
+        "poster": "assets/images/heritage-architecture.webp"
+      }
+    },
+    "About": {
+      "DevalayaAbout1": {
+        "sectionId": "about",
+        "eyebrow": "ABOUT US",
+        "titleLine1": "A LEGACY OF",
+        "titleLine2": "DEVOTION",
+        "tagline": "A sacred home of worship, seva and sanskar since 1998.",
+        "description": "Devalaya Mandir welcomes every devotee to daily darshan, aarti and puja. Our priests keep Vedic traditions alive through festivals, annadan and community seva, so that each generation can find peace and belonging here.",
+        "stats": [
+          {
+            "id": "years-of-seva",
+            "target": 25,
+            "suffix": "+",
+            "line1": "Years of",
+            "line2": "Seva"
+          },
+          {
+            "id": "daily-aartis",
+            "target": 5,
+            "suffix": "",
+            "line1": "Daily",
+            "line2": "Aartis"
+          },
+          {
+            "id": "annual-utsavs",
+            "target": 40,
+            "suffix": "+",
+            "line1": "Annual",
+            "line2": "Utsavs"
+          }
+        ],
+        "cta": {
+          "label": "CONTACT US",
+          "href": "#contact"
+        },
+        "images": {
+          "shikhara": {
+            "key": "assets/images/about-shikhara.webp",
+            "alt": "Carved stone shikhara of a Hindu temple against a blue sky"
+          },
+          "carving": {
+            "key": "assets/images/about-carving.webp",
+            "alt": "Stone sculpture carved on a temple wall"
+          },
+          "diya": {
+            "key": "assets/images/about-diya.webp",
+            "alt": "Lit oil diyas glowing inside the temple"
+          }
+        }
+      }
+    },
+    "Sevas": {
+      "DevalayaSevas1": {
+        "sectionId": "sevas",
+        "eyebrow": "DAILY WORSHIP",
+        "title": "SEVAS & PUJAS",
+        "autoPlayMs": 2800,
+        "controls": {
+          "prevAriaLabel": "Previous seva",
+          "nextAriaLabel": "Next seva"
+        },
+        "hoverAltSuffix": "ritual view",
+        "items": [
+          {
+            "id": "maha-aarti",
+            "name": "Maha Aarti",
+            "subtitle": "Evening lamp offering with bells and conch",
+            "timing": "6:30 PM Daily",
+            "image": "assets/images/seva-aarti.webp",
+            "hoverImage": "assets/images/seva-aarti-alt.webp"
+          },
+          {
+            "id": "rudra-abhishek",
+            "name": "Rudra Abhishek",
+            "subtitle": "Sacred bathing ritual offered to Lord Shiva",
+            "timing": "7:00 AM Mondays",
+            "image": "assets/images/seva-abhishek.webp",
+            "hoverImage": "assets/images/seva-abhishek-alt.webp"
+          },
+          {
+            "id": "havan-seva",
+            "name": "Havan Seva",
+            "subtitle": "Vedic fire ritual for health and prosperity",
+            "timing": "9:00 AM Sundays",
+            "image": "assets/images/seva-havan.webp",
+            "hoverImage": "assets/images/seva-havan-alt.webp"
+          },
+          {
+            "id": "pushpa-alankar",
+            "name": "Pushpa Alankar",
+            "subtitle": "Deity decoration with fresh marigold garlands",
+            "timing": "8:00 AM Daily",
+            "image": "assets/images/seva-pushpa.webp",
+            "hoverImage": "assets/images/seva-pushpa-alt.webp"
+          },
+          {
+            "id": "deepa-seva",
+            "name": "Deepa Seva",
+            "subtitle": "Light a row of diyas in your family name",
+            "timing": "7:00 PM Daily",
+            "image": "assets/images/seva-deepa.webp",
+            "hoverImage": "assets/images/seva-deepa-alt.webp"
+          },
+          {
+            "id": "archana-thali",
+            "name": "Archana Thali",
+            "subtitle": "Puja thali with prasad and sankalp",
+            "timing": "10:00 AM Daily",
+            "image": "assets/images/seva-thali.webp",
+            "hoverImage": "assets/images/seva-thali-alt.webp"
+          },
+          {
+            "id": "rangoli-seva",
+            "name": "Rangoli Seva",
+            "subtitle": "Festive rangoli at the temple entrance",
+            "timing": "6:00 AM Fridays",
+            "image": "assets/images/seva-rangoli.webp",
+            "hoverImage": "assets/images/seva-rangoli-alt.webp"
+          }
+        ]
+      }
+    },
+    "Heritage": {
+      "DevalayaHeritage1": {
+        "sectionId": "heritage",
+        "cards": [
+          {
+            "id": "architecture",
+            "eyebrow": "01 / ARCHITECTURE",
+            "title": "VIMANA",
+            "image": "assets/images/heritage-architecture.webp",
+            "alt": "Temple vimana and courtyard at dusk",
+            "ctaLabel": "Contact Us",
+            "ctaHref": "#contact"
+          },
+          {
+            "id": "sculpture",
+            "eyebrow": "02 / SCULPTURE",
+            "title": "MANDAPA",
+            "image": "assets/images/heritage-pillars.webp",
+            "alt": "Carved stone pillars of a temple mandapa",
+            "ctaLabel": "Contact Us",
+            "ctaHref": "#contact"
+          }
+        ]
+      }
+    },
+    "Festivals": {
+      "DevalayaFestivals1": {
+        "sectionId": "festivals",
+        "eyebrow": "UTSAV CALENDAR",
+        "title": "FESTIVALS",
+        "items": [
+          {
+            "id": "rath-yatra",
+            "title": "RATH YATRA",
+            "image": "assets/images/festival-rathyatra.webp",
+            "alt": "Decorated chariot during Rath Yatra"
+          },
+          {
+            "id": "navratri",
+            "title": "NAVRATRI",
+            "image": "assets/images/festival-navratri.webp",
+            "alt": "Goddess Durga decorated for Navratri"
+          },
+          {
+            "id": "diwali",
+            "title": "DIWALI",
+            "image": "assets/images/festival-diwali.webp",
+            "alt": "Clay diyas lit for Diwali"
+          }
+        ]
+      }
+    },
+    "SpecialPuja": {
+      "DevalayaSpecialPuja1": {
+        "sectionId": "special-puja",
+        "title": "SPECIAL PUJA",
+        "tagline": "Family Sankalp & Sanskar",
+        "zoomScale": 2.4,
+        "image": "assets/images/special-puja.webp",
+        "imageAlt": "Puja plates with flowers and lamps prepared for a family ceremony",
+        "cta": {
+          "label": "BOOK PUJA",
+          "href": "#contact"
+        }
+      }
+    },
+    "Darshan": {
+      "DevalayaDarshan1": {
+        "sectionId": "darshan",
+        "eyebrow": "SACRED SHRINES",
+        "title": "DARSHAN",
+        "panels": [
+          {
+            "id": "ganesha",
+            "title": "Ganesha",
+            "image": "assets/images/darshan-ganesha.webp",
+            "hoverImage": "assets/images/darshan-ganesha-alt.webp",
+            "alt": "Lord Ganesha adorned in festive finery",
+            "hoverAlt": "Carved Ganesha idol with flower garlands"
+          },
+          {
+            "id": "shiva",
+            "title": "Shiva",
+            "image": "assets/images/darshan-shiva.webp",
+            "hoverImage": "assets/images/darshan-shiva-alt.webp",
+            "alt": "Statue of Lord Shiva in meditation",
+            "hoverAlt": "Tall Shiva statue overlooking the sea"
+          },
+          {
+            "id": "krishna",
+            "title": "Radha Krishna",
+            "image": "assets/images/darshan-krishna.webp",
+            "hoverImage": "assets/images/darshan-krishna-alt.webp",
+            "alt": "Radha Krishna shrine decorated with garlands",
+            "hoverAlt": "Radha and Krishna idols in golden finish"
+          },
+          {
+            "id": "devi",
+            "title": "Devi",
+            "image": "assets/images/darshan-devi.webp",
+            "hoverImage": "assets/images/darshan-devi-alt.webp",
+            "alt": "Goddess Durga idol in white and gold",
+            "hoverAlt": "Goddess Durga riding her lion"
+          }
+        ]
+      }
+    },
+    "Contact": {
+      "DevalayaContact1": {
+        "sectionId": "contact",
+        "eyebrow": "TEMPLE OFFICE",
+        "title": "CONTACT",
+        "image": "assets/images/contact-gopuram.webp",
+        "imageAlt": "Temple gopuram lit up in the evening",
+        "form": {
+          "nameLabel": "Name",
+          "namePlaceholder": "Name",
+          "emailLabel": "Email",
+          "emailPlaceholder": "Email",
+          "messageLabel": "Message",
+          "messagePlaceholder": "Message",
+          "submitLabel": "SEND",
+          "successBadge": "Message Received",
+          "successGreetingPrefix": "Namaste,",
+          "successTextBefore": "Our temple office will reply to",
+          "successTextAfter": "shortly.",
+          "resetLabel": "Send Another"
+        }
+      }
+    },
+    "Footer": {
+      "DevalayaFooter1": {
+        "logo": "assets/images/devalaya-logo.svg",
+        "logoAlt": "Devalaya Mandir",
+        "homeHref": "#home",
+        "homeAriaLabel": "Devalaya Mandir Home",
+        "description": "A place of daily darshan, aarti, festivals and seva, keeping Vedic traditions alive for every family since 1998.",
+        "socialAriaPrefix": "Devalaya",
+        "socialLinks": [
+          {
+            "id": "instagram",
+            "label": "Instagram",
+            "href": "https://instagram.com",
+            "icon": "instagram"
+          },
+          {
+            "id": "facebook",
+            "label": "Facebook",
+            "href": "https://facebook.com",
+            "icon": "facebook"
+          },
+          {
+            "id": "youtube",
+            "label": "YouTube",
+            "href": "https://youtube.com",
+            "icon": "youtube"
+          },
+          {
+            "id": "twitter",
+            "label": "Twitter",
+            "href": "https://x.com",
+            "icon": "twitter"
+          }
+        ],
+        "exploreTitle": "Explore",
+        "exploreLinks": [
+          {
+            "id": "footer-home",
+            "label": "Home",
+            "href": "#home"
+          },
+          {
+            "id": "footer-about",
+            "label": "About Us",
+            "href": "#about"
+          },
+          {
+            "id": "footer-sevas",
+            "label": "Daily Sevas",
+            "href": "#sevas"
+          },
+          {
+            "id": "footer-heritage",
+            "label": "Heritage",
+            "href": "#heritage"
+          }
+        ],
+        "visitTitle": "Worship",
+        "visitLinks": [
+          {
+            "id": "footer-festivals",
+            "label": "Festivals",
+            "href": "#festivals"
+          },
+          {
+            "id": "footer-special-puja",
+            "label": "Special Puja",
+            "href": "#special-puja"
+          },
+          {
+            "id": "footer-darshan",
+            "label": "Darshan",
+            "href": "#darshan"
+          },
+          {
+            "id": "footer-contact",
+            "label": "Contact Us",
+            "href": "#contact"
+          }
+        ],
+        "addressTitle": "Visit the Temple",
+        "copyrightPrefix": "Copyright ©",
+        "copyrightCompany": "Devalaya Mandir. All Rights Reserved.",
+        "designedByPrefix": "Designed by",
+        "designedByName": "Lestow",
+        "designedByHref": "https://lestow.com",
+        "logoImage": "assets/images/devalaya-logo.svg",
+        "image": "assets/images/devalaya-logo.svg",
+        "brand": {
+          "phone": "+910000000000",
+          "email": "info@xyz.com",
+          "emailHref": "mailto:info@xyz.com",
+          "fullAddress": "Temple Road, Varanasi, Uttar Pradesh 221001, India"
+        }
+      }
+    }
+  }
+}

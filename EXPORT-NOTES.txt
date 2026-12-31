@@ -1,0 +1,42 @@
+Lestow Theme Upload package: Devalaya Temple
+Theme key: devalaya-20261231120000
+
+Upload: ZIP assets/, components/, lib/, content.json, theme.json, EXPORT-NOTES.txt
+and upload at /admin/theme-upload
+
+Photo and video credits (Wikimedia Commons; CC BY / CC BY-SA files require attribution,
+resized and converted to WebP):
+about-shikhara.webp — Udaipur-Jagdish Temple-13-Shikhara-20131013.jpg — Daniel VILLAFRUELA — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Udaipur-Jagdish_Temple-13-Shikhara-20131013.jpg
+about-carving.webp — Sculptures of Brihadisvara Temple, Thanjavur, Tamil Nadu, India (1999).jpg — Ryan from Toronto, Canada — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Sculptures_of_Brihadisvara_Temple,_Thanjavur,_Tamil_Nadu,_India_(1999).jpg
+about-diya.webp — Diya Lamp.jpg — Ara Basu — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Diya_Lamp.jpg
+seva-aarti.webp — Ganga Aarti at Varanasi in the evening.jpg — Vimalinarc — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Ganga_Aarti_at_Varanasi_in_the_evening.jpg
+seva-aarti-alt.webp — Ganga Aarti Varanasi.jpg — Philip Nalangan — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Ganga_Aarti_Varanasi.jpg
+seva-abhishek.webp — Lord Shiva Statue, Murdeshwar, Uttara Kannada, Karnataka, India (2018).jpg — Ganesh07Naik — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Lord_Shiva_Statue,_Murdeshwar,_Uttara_Kannada,_Karnataka,_India_(2018).jpg
+seva-abhishek-alt.webp — Statue of Lord Shiva in Murdeshvar, India.jpg — Stardust1972 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Statue_of_Lord_Shiva_in_Murdeshvar,_India.jpg
+seva-havan.webp — Havan kund ( Fire pit ).jpg — Sush Motwani — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Havan_kund_(_Fire_pit_).jpg
+seva-havan-alt.webp — Ram Ghat Aarti.jpg — Skclicks — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Ram_Ghat_Aarti.jpg
+seva-pushpa.webp — Marigold garlands, Pak Khlong Talat flower market Bangkok.jpg — Gzzz — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Marigold_garlands,_Pak_Khlong_Talat_flower_market_Bangkok.jpg
+seva-pushpa-alt.webp — Marigold Garland - Kolkata 2012-10-15 0760.JPG — Biswarup Ganguly — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Marigold_Garland_-_Kolkata_2012-10-15_0760.JPG
+seva-deepa.webp — Diye ki thali 01.jpg — Suyash Dwivedi — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Diye_ki_thali_01.jpg
+seva-deepa-alt.webp — Thiruvegappura temple 04.jpg — Argopal at ml.wikipedia — Public domain — https://commons.wikimedia.org/wiki/File:Thiruvegappura_temple_04.jpg
+seva-thali.webp — Arcana Plate for Worship.jpg — Vish79 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Arcana_Plate_for_Worship.jpg
+seva-thali-alt.webp — Borondala.JPG — Sssxccal — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Borondala.JPG
+seva-rangoli.webp — Rangoli on Diwali 2020 at Moga, Punjab, India.jpg — Nitesh Gill — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Rangoli_on_Diwali_2020_at_Moga,_Punjab,_India.jpg
+seva-rangoli-alt.webp — The Rangoli of Lights.jpg — Subharnab Majumdar — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:The_Rangoli_of_Lights.jpg
+darshan-ganesha.webp — Lord Ganesha idol inside Shri Priyakant Ju Temple, Vrindavan.jpg — Aliva Sahoo — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Lord_Ganesha_idol_inside_Shri_Priyakant_Ju_Temple,_Vrindavan.jpg
+darshan-ganesha-alt.webp — Ganesha idol colorful at Maa Durga Sai Baba Temple in Orlando.jpg — Kiran891 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Ganesha_idol_colorful_at_Maa_Durga_Sai_Baba_Temple_in_Orlando.jpg
+darshan-shiva.webp — Statue of lord Shiva at the Parmarth Niketan, in Rishikesh, Uttarakhand, India.jpg — Billjones94 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Statue_of_lord_Shiva_at_the_Parmarth_Niketan,_in_Rishikesh,_Uttarakhand,_India.jpg
+darshan-shiva-alt.webp — Murudeshwara Shiva Statue.jpg — vivek raj from mangalore, india — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Murudeshwara_Shiva_Statue.jpg
+darshan-krishna.webp — Idol of Radha Krishna inside the main sanctum of Radha Krishna temple, Dibrugarh 01.jpg — AjayDas — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Idol_of_Radha_Krishna_inside_the_main_sanctum_of_Radha_Krishna_temple,_Dibrugarh_01.jpg
+darshan-krishna-alt.webp — Radha Krishna idol.jpg — Adbh266 — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Radha_Krishna_idol.jpg
+darshan-devi.webp — Idol at Chittaranjan Park Cooperative Pandal Durga Puja in 2017.jpg — Slyronit — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Idol_at_Chittaranjan_Park_Cooperative_Pandal_Durga_Puja_in_2017.jpg
+darshan-devi-alt.webp — Idol of Goddess Durga (Ceremonial Worship) 18.jpg — M_Sarkar — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Idol_of_Goddess_Durga_(Ceremonial_Worship)_18.jpg
+festival-rathyatra.webp — Rath Yatra at Cooksville, Maryland.jpg — Samapika Mohanty — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Rath_Yatra_at_Cooksville,_Maryland.jpg
+festival-navratri.webp — Idol of Goddess Durga (Ceremonial Worship) 22.jpg — M_Sarkar — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Idol_of_Goddess_Durga_(Ceremonial_Worship)_22.jpg
+festival-diwali.webp — Diya Lamp.jpg — Ara Basu — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Diya_Lamp.jpg
+special-puja.webp — Hindu pooja thali.jpg — suketdedhia — CC0 — https://commons.wikimedia.org/wiki/File:Hindu_pooja_thali.jpg
+heritage-architecture.webp — Brihadisvara Temple during Maha Shivaratri-WUS03611 (edit).jpg — Original:  Rainer Halama
+Derivative work:  UnpetitproleX — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Brihadisvara_Temple_during_Maha_Shivaratri-WUS03611_(edit).jpg
+heritage-pillars.webp — Hampi - Vittala Temple - Kalyana Mandapa Columns.jpg — Ingo Mehling — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Hampi_-_Vittala_Temple_-_Kalyana_Mandapa_Columns.jpg
+contact-gopuram.webp — Night view of Raja Gopuram Annvaram.jpg — Mukesh721 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Night_view_of_Raja_Gopuram_Annvaram.jpg
+hero-aarti.webm — Video of Drone doing coverage during Mahastami Aarti of Durga Puja 2021 at Mudiali club Kolkata VID 20211013 121553.webm — Sumita Roy Dutta — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Video_of_Drone_doing_coverage_during_Mahastami_Aarti_of_Durga_Puja_2021_at_Mudiali_club_Kolkata_VID_20211013_121553.webm

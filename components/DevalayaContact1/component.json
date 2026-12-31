@@ -1,0 +1,35 @@
+{
+  "key": "DevalayaContact1",
+  "sectionType": "Contact",
+  "folder": "contact",
+  "name": "DevalayaContact1",
+  "editorFields": [
+    "sectionId",
+    "eyebrow",
+    "title",
+    "image",
+    "imageAlt",
+    "form"
+  ],
+  "defaultContent": {
+    "sectionId": "contact",
+    "eyebrow": "TEMPLE OFFICE",
+    "title": "CONTACT",
+    "image": "assets/images/contact-gopuram.webp",
+    "imageAlt": "Temple gopuram lit up in the evening",
+    "form": {
+      "nameLabel": "Name",
+      "namePlaceholder": "Name",
+      "emailLabel": "Email",
+      "emailPlaceholder": "Email",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Message",
+      "submitLabel": "SEND",
+      "successBadge": "Message Received",
+      "successGreetingPrefix": "Namaste,",
+      "successTextBefore": "Our temple office will reply to",
+      "successTextAfter": "shortly.",
+      "resetLabel": "Send Another"
+    }
+  }
+}
