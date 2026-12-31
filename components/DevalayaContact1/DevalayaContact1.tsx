@@ -26,7 +26,7 @@ function ensureDevalayaTheme() {
   style.textContent = "[data-site-theme-root]{font-family:var(--font-body,Mukta,system-ui,sans-serif);color:var(--foreground,#FFF3E0);background:var(--hero-bg,#1A0705)}[data-site-theme-root] h1,[data-site-theme-root] h2,[data-site-theme-root] h3,[data-site-theme-root] h4,[data-site-theme-root] h5,[data-site-theme-root] h6{font-family:var(--font-heading,'Cinzel',Georgia,serif)}";
   document.head.appendChild(style);
 }
-import { mapThemeUploadAssetsInData } from "../../../lib/restaurantFoodAssets";
+import { mapThemeUploadAssetsInData } from "../../../lib/devalayaThemeAssets";
 function normalizePackMedia(value: any): any {
   if (typeof value === "string") {
     const t = value.trim();

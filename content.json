@@ -68,8 +68,8 @@
       "DevalayaHero1": {
         "sectionId": "home",
         "ariaLabel": "Devalaya Mandir Aarti Darshan",
-        "video": "assets/videos/hero-aarti.webm",
-        "videoType": "video/webm",
+        "video": "assets/videos/hero-aarti.mp4",
+        "videoType": "video/mp4",
         "poster": "assets/images/heritage-architecture.webp"
       }
     },

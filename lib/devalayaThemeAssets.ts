@@ -3,23 +3,14 @@
 const S3_THEMES =
   "https://lestow-uploads.s3.ap-south-1.amazonaws.com/themes";
 
-/**
- * Theme Upload template keys (ZIP pack), not classic `template-*` ids.
- * Known family prefixes + timestamped keys (`…-20261017111559`).
- */
+/** Devalaya Temple theme pack key, used when the page URL does not carry one. */
+const DEVALAYA_THEME_KEY = "devalaya-20261231120000";
+
+/** Theme Upload template keys: `devalaya-…` or any key with a YYYYMMDDHHmmss suffix. */
 export function isThemeUploadTemplateId(templateId?: string | null): boolean {
   const id = String(templateId || "").trim();
   if (!id) return false;
-  if (
-    /^(restaurant-food-|wedding-|law-firm-|computer-repairing-|techverzo-|online-courses-|veyora-|veyra-studio-|consultezone-|consultez-|petlimb-|vorixreal-|appliance-repair-|move-nest-|plumbinghomeone-|plumbing-|joyvia-|sarenity-|weblance-|aanya-|mental-health-counsler-|mentalhealthcounsler-|ledger-|ledger1-|talentbridge-|fixaro-|fixaro1-|voltix-|startedge-|hirenz-|taxpro-|taxpro-new|aarogya-|constrix-|mavelle-)/i.test(
-      id,
-    )
-  ) {
-    return true;
-  }
-  // Packer often suffixes YYYYMMDDHHmmss
-  if (/-[0-9]{14}$/.test(id)) return true;
-  return false;
+  return /^devalaya-/i.test(id) || /-[0-9]{14}$/.test(id);
 }
 
 /** Classic shared stock — never mixed into Theme Upload media pickers. */
@@ -40,15 +31,9 @@ export const CLASSIC_EDITOR_STOCK_IMAGES = [
   "/categories/school/bg33.png",
 ] as const;
 
-/** Family prefix for pack keys: computer-repairing-1 ↔ computer-repairing-2026… */
+/** Family prefix for pack keys: devalaya-20261231120000 → devalaya */
 function themeUploadFamilyPrefix(templateId: string) {
   const id = String(templateId || "").trim().toLowerCase();
-  if (!id) return "";
-  const known = id.match(
-    /^(restaurant-food|wedding|law-firm|computer-repairing|techverzo|online-courses|consultezone|consultez|veyora|veyra-studio|petlimb|vorixreal|appliance-repair|move-nest|plumbinghomeone|plumbing|joyvia|sarenity|weblance|aanya|mental-health-counsler|mentalhealthcounsler|ledger|ledger1|talentbridge|fixaro|fixaro1)/i,
-  );
-  if (known?.[1]) return known[1].toLowerCase();
-  // timestamped pack key → strip -YYYYMMDDHHmmss
   return id.replace(/-[0-9]{14}$/, "");
 }
 
@@ -215,7 +200,7 @@ export function themeUploadBreadcrumbFields(
   };
 }
 
-/** Any Theme Upload key from URL / query (wedding-…, restaurant-food-…). */
+/** Any Theme Upload key from URL / query (devalaya-…). */
 export function resolveThemeUploadAssetKey(): string {
   if (typeof window !== "undefined") {
     const w = window as Window & { __LESTOW_THEME_ASSET_KEY__?: string };
@@ -234,27 +219,14 @@ export function resolveThemeUploadAssetKey(): string {
     }
   }
   return (
-    process.env.NEXT_PUBLIC_RESTAURANT_THEME_KEY?.trim() || "restaurant-food-1"
+    process.env.NEXT_PUBLIC_DEVALAYA_THEME_KEY?.trim() || DEVALAYA_THEME_KEY
   );
 }
 
-/** @deprecated use resolveThemeUploadAssetKey */
-export function resolveRestaurantFoodThemeKey(): string {
-  return resolveThemeUploadAssetKey();
-}
-
-export function restaurantFoodAssetBase(themeKey?: string) {
+export function themeUploadAssetBase(themeKey?: string) {
   const key = (themeKey || resolveThemeUploadAssetKey()).trim();
   return `${S3_THEMES}/${key}/assets`;
 }
-
-/** Alias — Theme Upload (any category) asset base */
-export const themeUploadAssetBase = restaurantFoodAssetBase;
-
-/** @deprecated use restaurantFoodAssetBase() — kept for older imports */
-export const RESTAURANT_FOOD_ASSET_BASE = restaurantFoodAssetBase(
-  "restaurant-food-1",
-);
 
 /** Pack URLs sometimes keep `http://localhost:4000/uploads/themes/...` — map to S3. */
 export function rewriteLocalThemeUploadUrl(url: string): string {
@@ -276,18 +248,15 @@ export function rewriteLocalThemeUploadUrl(url: string): string {
 }
 
 /** Map package paths like `/banner/hero.webp` → public S3 URL for active theme key. */
-export function restaurantFoodAsset(path: string | undefined | null) {
+export function themeUploadAsset(path: string | undefined | null) {
   const raw = String(path || "").trim();
   if (!raw) return "";
   if (/^(data:|blob:)/i.test(raw)) return raw;
   if (/^https?:/i.test(raw)) return rewriteLocalThemeUploadUrl(raw);
   const cleaned = raw.replace(/^\.\//, "").replace(/^\/+/, "");
   const segments = cleaned.split("/").map((part) => encodeURIComponent(part));
-  return `${restaurantFoodAssetBase()}/${segments.join("/")}`;
+  return `${themeUploadAssetBase()}/${segments.join("/")}`;
 }
-
-/** Alias for Theme Upload (wedding / restaurant / …) */
-export const themeUploadAsset = restaurantFoodAsset;
 
 /** True when preview/editor URL has a Theme Upload template key. */
 export function isThemeUploadAssetContext(): boolean {
@@ -305,11 +274,6 @@ export function isThemeUploadAssetContext(): boolean {
     /* ignore */
   }
   return false;
-}
-
-/** @deprecated use isThemeUploadAssetContext */
-export function isRestaurantFoodThemeContext(): boolean {
-  return isThemeUploadAssetContext();
 }
 
 /**
@@ -358,7 +322,7 @@ export function mapThemeUploadAssetsInData<T>(data: T): T {
         // Theme packs often ship localhost:4000/uploads/themes/... — rewrite to S3.
         encoded = rewriteLocalThemeUploadUrl(encoded);
         // Teach asset base from pack S3 key (e.g. computer-repairing-2026… vs …-1).
-        // Never hijack a different theme family (law-firm-1 must not become lexora-*).
+        // Never hijack a different theme family (a different pack must not take over).
         if (typeof window !== "undefined" && /\/themes\//i.test(encoded)) {
           const m = encoded.match(/\/themes\/([^/]+)\//i);
           const packKey = m?.[1] ? decodeURIComponent(m[1]) : "";
